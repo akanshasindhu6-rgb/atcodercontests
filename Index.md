@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Two Sum](./LeetCode/two-sum) - *Easy*
 - [Q1. Find the Mirror Exception](./LeetCode/q1-find-the-mirror-exception) - *Easy*
 - [Q1. K-Step Array Simulation](./LeetCode/q1-k-step-array-simulation) - *Easy*
 - [Q2. Count Pairs With Equal Digit Sum and Index Gap](./LeetCode/q2-count-pairs-with-equal-digit-sum-and-index-gap) - *Medium*
