@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Q1. Count Dominant Elements](./LeetCode/q1-count-dominant-elements) - *Easy*
 - [Two Sum](./LeetCode/two-sum) - *Easy*
 - [Q1. Find the Mirror Exception](./LeetCode/q1-find-the-mirror-exception) - *Easy*
 - [Q1. K-Step Array Simulation](./LeetCode/q1-k-step-array-simulation) - *Easy*
